@@ -18,7 +18,6 @@ A clean and production-ready boilerplate featuring:
 - Access + Refresh Token Flow
 - Sequelize Models + Migrations
 - Role Based Authorization
-- Folder Structure for MNC-Level Projects
 - Logger with Morgan + Winston
 - Environment Config Support
 
